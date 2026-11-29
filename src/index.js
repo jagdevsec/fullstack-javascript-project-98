@@ -4,7 +4,7 @@ const ROUNDS_TO_WIN = 3;
 
 export default function runGame(description, generateRound) {
   console.log("¡Bienvenido a Brain Games!");
-  const name = readlineSync.question("¿Cual es tu nombre? ");
+  const name = readlineSync.question("¿Cuál es tu nombre? ");
   console.log(`¡Hola, ${name}!`);
   console.log(description);
 
