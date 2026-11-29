@@ -31,6 +31,7 @@ npm link
 - `brain-calc`
 - `brain-gcd`
 - `brain-progression`
+- `brain-prime`
 
 Grabación de instalación, partida ganada y partida perdida (`brain-even`):
 [https://asciinema.org/a/j7PsZuNauIBpmKOd](https://asciinema.org/a/j7PsZuNauIBpmKOd)
@@ -43,6 +44,9 @@ Grabación de `brain-gcd` (inicio, caso correcto y caso incorrecto):
 
 Grabación de `brain-progression` (partida con respuestas correctas y partida con error):
 [https://asciinema.org/a/r1G8S8lL0pS3DWDq](https://asciinema.org/a/r1G8S8lL0pS3DWDq)
+
+Grabación de `brain-prime` (partida con respuestas correctas y partida con error):
+[https://asciinema.org/a/qHThJ4nhA8srOOWG](https://asciinema.org/a/qHThJ4nhA8srOOWG)
 
 ---
 
