@@ -26,11 +26,19 @@ npm link
 
 <!-- Agregue ejemplos de ejecución y una grabación de asciinema: esto es lo que miran los empleadores -->
 
-brain-games
-brain-even
+- `brain-games`
+- `brain-even`
+- `brain-calc`
+- `brain-gcd`
 
-Grabación de instalación, partida ganada y partida perdida: https://asciinema.org/a/j7PsZuNauIBpmKOd
-Grabación de brain-calc (inicio, victoria y derrota): https://asciinema.org/a/cxOKADq9jcVl6es5
+Grabación de instalación, partida ganada y partida perdida (`brain-even`):
+[https://asciinema.org/a/j7PsZuNauIBpmKOd](https://asciinema.org/a/j7PsZuNauIBpmKOd)
+
+Grabación de `brain-calc` (inicio, victoria y derrota):
+[https://asciinema.org/a/cxOKADq9jcVl6es5](https://asciinema.org/a/cxOKADq9jcVl6es5)
+
+Grabación de `brain-gcd` (inicio, caso correcto y caso incorrecto):
+[https://asciinema.org/a/BDsGQfJlWnWQbEJ2](https://asciinema.org/a/BDsGQfJlWnWQbEJ2)
 
 ---
 
