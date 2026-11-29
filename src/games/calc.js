@@ -1,6 +1,6 @@
 import runGame from "../index.js";
 
-const DESCRIPTION = "¿Cual es el resultado de la expresión?";
+const DESCRIPTION = "¿Cuál es el resultado de la expresión?";
 const MIN_NUMBER = 1;
 const MAX_NUMBER = 25;
 const OPERATORS = ["+", "-", "*"];
