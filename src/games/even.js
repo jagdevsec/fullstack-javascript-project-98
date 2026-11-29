@@ -11,7 +11,7 @@ const getRandomInt = (min, max) =>
 
 export default function playEvenGame() {
   console.log("¡Bienvenido a Brain Games!");
-  const name = readlineSync.question("¿Cual es tu nombre? ");
+  const name = readlineSync.question("¿Cuál es tu nombre? ");
   console.log(`¡Hola, ${name}!`);
   console.log(
     'Responde "yes" si el número es par, de lo contrario responde "no".',
