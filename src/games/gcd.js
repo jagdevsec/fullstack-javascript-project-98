@@ -1,23 +1,21 @@
 import runGame from "../index.js";
+import getRandomInt from "../utils.js";
 
 const DESCRIPTION = "Encuentra el máximo común divisor de los números dados.";
 const MIN_NUMBER = 1;
 const MAX_NUMBER = 100;
 
-const getRandomInt = (min, max) =>
-  Math.floor(Math.random() * (max - min + 1)) + min;
-
 const getGcd = (firstNumber, secondNumber) => {
-  let a = Math.abs(firstNumber);
-  let b = Math.abs(secondNumber);
+  let dividend = Math.abs(firstNumber);
+  let divisor = Math.abs(secondNumber);
 
-  while (b !== 0) {
-    const temp = b;
-    b = a % b;
-    a = temp;
+  while (divisor !== 0) {
+    const remainder = dividend % divisor;
+    dividend = divisor;
+    divisor = remainder;
   }
 
-  return a;
+  return dividend;
 };
 
 const generateRound = () => {
