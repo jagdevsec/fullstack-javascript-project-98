@@ -1,4 +1,5 @@
 import runGame from "../index.js";
+import getRandomInt from "../utils.js";
 
 const DESCRIPTION = "¿Qué número falta en la progresión?";
 const PROGRESSION_LENGTH = 10;
@@ -6,9 +7,6 @@ const MIN_START = 1;
 const MAX_START = 30;
 const MIN_STEP = 1;
 const MAX_STEP = 10;
-
-const getRandomInt = (min, max) =>
-  Math.floor(Math.random() * (max - min + 1)) + min;
 
 const buildProgression = (start, step, length) => {
   const progression = [];

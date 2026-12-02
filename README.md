@@ -1,19 +1,35 @@
 # Proyecto: Juegos mentales
 
 [![hexlet-check](https://github.com/jagdevsec/fullstack-javascript-project-98/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/jagdevsec/fullstack-javascript-project-98/actions)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=jagdevsec_fullstack-javascript-project-98&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=jagdevsec_fullstack-javascript-project-98)
 
 Sumérgete en el complejo ecosistema de JavaScript, aprende a configurar tu entorno de trabajo. Hazte amigo del linter (analizador de calidad de código) y del administrador de dependencias npm. Comprende las diferencias entre git y GitHub, trabaja con repositorios externos. Obtén experiencia en la construcción de la arquitectura de una aplicación completa y en la escritura de código limpio.
 
 Proyecto de aprendizaje de Códica: https://app.codica.la/programs/fullstack-javascript
 Así debería funcionar: https://asciinema.org/a/l40Lrk3midkLmNEOmgZErGnY7
 
+## Descripción
+
+Brain Games es un conjunto de cinco juegos mentales para la terminal. En cada juego hay que responder correctamente a tres preguntas seguidas para ganar; con un solo error, la partida termina.
+
+| Juego | Comando | Objetivo |
+|---|---|---|
+| Par | `brain-even` | Responder `yes` si el número es par y `no` si es impar. |
+| Calculadora | `brain-calc` | Calcular el resultado de una expresión con `+`, `-` o `*`. |
+| MCD | `brain-gcd` | Encontrar el máximo común divisor de dos números. |
+| Progresión | `brain-progression` | Encontrar el número que falta en una progresión aritmética. |
+| Primo | `brain-prime` | Responder `yes` si el número es primo y `no` si no lo es. |
+
+## Requisitos mínimos
+
+- Node.js 20 o superior
+- npm 10 o superior
+
 ## Stack
 
 - JavaScript
 
 ## Instalación
-
-<!-- Describa la instalación: clonación, dependencias, variables de entorno -->
 
 ```bash
 git clone https://github.com/jagdevsec/fullstack-javascript-project-98.git
@@ -24,7 +40,7 @@ npm link
 
 ## Uso
 
-<!-- Agregue ejemplos de ejecución y una grabación de asciinema: esto es lo que miran los empleadores -->
+Después de `npm link`, ejecuta cualquiera de los comandos (o `make <comando>` sin instalar, por ejemplo `make brain-even`):
 
 - `brain-games`
 - `brain-even`

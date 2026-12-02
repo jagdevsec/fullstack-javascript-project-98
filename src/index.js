@@ -1,16 +1,13 @@
 import readlineSync from "readline-sync";
+import greetUser from "./cli.js";
 
 const ROUNDS_TO_WIN = 3;
 
 export default function runGame(description, generateRound) {
-  console.log("¡Bienvenido a Brain Games!");
-  const name = readlineSync.question("¿Cuál es tu nombre? ");
-  console.log(`¡Hola, ${name}!`);
+  const name = greetUser();
   console.log(description);
 
-  let correctAnswers = 0;
-
-  while (correctAnswers < ROUNDS_TO_WIN) {
+  for (let round = 0; round < ROUNDS_TO_WIN; round += 1) {
     const { question, correctAnswer } = generateRound();
     console.log(`Pregunta: ${question}`);
     const userAnswer = readlineSync.question("Tu respuesta: ").trim();
@@ -24,7 +21,6 @@ export default function runGame(description, generateRound) {
     }
 
     console.log("¡Correcto!");
-    correctAnswers += 1;
   }
 
   console.log(`¡Felicidades, ${name}!`);
