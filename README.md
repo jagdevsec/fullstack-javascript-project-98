@@ -1,35 +1,48 @@
-# Proyecto: Juegos mentales
+# Juegos mentales
 
 [![hexlet-check](https://github.com/jagdevsec/fullstack-javascript-project-98/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/jagdevsec/fullstack-javascript-project-98/actions)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=jagdevsec_fullstack-javascript-project-98&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=jagdevsec_fullstack-javascript-project-98)
 
-Sumérgete en el complejo ecosistema de JavaScript, aprende a configurar tu entorno de trabajo. Hazte amigo del linter (analizador de calidad de código) y del administrador de dependencias npm. Comprende las diferencias entre git y GitHub, trabaja con repositorios externos. Obtén experiencia en la construcción de la arquitectura de una aplicación completa y en la escritura de código limpio.
+Cinco juegos de cálculo mental para la terminal, hechos con Node.js. En cada juego hay que acertar tres preguntas seguidas para ganar; con un solo error, la partida termina y se muestra la respuesta correcta.
 
-Proyecto de aprendizaje de Códica: https://app.codica.la/programs/fullstack-javascript
-Así debería funcionar: https://asciinema.org/a/l40Lrk3midkLmNEOmgZErGnY7
+[![Partida de brain-even en la terminal](https://asciinema.org/a/j7PsZuNauIBpmKOd.svg)](https://asciinema.org/a/j7PsZuNauIBpmKOd)
 
-## Descripción
+## Juegos
 
-Brain Games es un conjunto de cinco juegos mentales para la terminal. En cada juego hay que responder correctamente a tres preguntas seguidas para ganar; con un solo error, la partida termina.
+| Juego | Comando | Objetivo | Grabación |
+| --- | --- | --- | --- |
+| Par | `brain-even` | Responder `yes` si el número es par y `no` si es impar. | [ver](https://asciinema.org/a/j7PsZuNauIBpmKOd) |
+| Calculadora | `brain-calc` | Calcular el resultado de una expresión con `+`, `-` o `*`. | [ver](https://asciinema.org/a/cxOKADq9jcVl6es5) |
+| MCD | `brain-gcd` | Encontrar el máximo común divisor de dos números. | [ver](https://asciinema.org/a/BDsGQfJlWnWQbEJ2) |
+| Progresión | `brain-progression` | Encontrar el número que falta en una progresión aritmética. | [ver](https://asciinema.org/a/r1G8S8lL0pS3DWDq) |
+| Primo | `brain-prime` | Responder `yes` si el número es primo y `no` si no lo es. | [ver](https://asciinema.org/a/qHThJ4nhA8srOOWG) |
 
-| Juego | Comando | Objetivo |
-|---|---|---|
-| Par | `brain-even` | Responder `yes` si el número es par y `no` si es impar. |
-| Calculadora | `brain-calc` | Calcular el resultado de una expresión con `+`, `-` o `*`. |
-| MCD | `brain-gcd` | Encontrar el máximo común divisor de dos números. |
-| Progresión | `brain-progression` | Encontrar el número que falta en una progresión aritmética. |
-| Primo | `brain-prime` | Responder `yes` si el número es primo y `no` si no lo es. |
-
-## Requisitos mínimos
-
-- Node.js 20 o superior
-- npm 10 o superior
+El comando `brain-games` solo saluda y pregunta el nombre.
 
 ## Stack
 
-- JavaScript
+- JavaScript (módulos ES) sobre Node.js
+- [readline-sync](https://www.npmjs.com/package/readline-sync) para leer las respuestas
+- ESLint y SonarCloud para la calidad del código
+
+## Cómo está hecho
+
+- **Un solo motor para todos los juegos.** `src/index.js` contiene el ciclo de la partida: saluda, hace tres preguntas, compara las respuestas y anuncia el resultado.
+- **Cada juego es una función que genera una ronda.** Los archivos de `src/games/` solo aportan la descripción y una función que devuelve la pregunta y su respuesta correcta. Añadir un juego nuevo no requiere tocar el motor.
+- **Ejecutables mínimos.** Cada archivo de `bin/` importa un juego y lo inicia.
+
+```text
+bin/          un ejecutable por comando
+src/
+  index.js    motor común de la partida
+  cli.js      saludo y nombre del jugador
+  utils.js    números aleatorios
+  games/      even, calc, gcd, progression y prime
+```
 
 ## Instalación
+
+Requisitos: Node.js 20 o superior y npm 10 o superior.
 
 ```bash
 git clone https://github.com/jagdevsec/fullstack-javascript-project-98.git
@@ -40,29 +53,17 @@ npm link
 
 ## Uso
 
-Después de `npm link`, ejecuta cualquiera de los comandos (o `make <comando>` sin instalar, por ejemplo `make brain-even`):
+Después de `npm link`, cada juego se inicia con su comando:
 
-- `brain-games`
-- `brain-even`
-- `brain-calc`
-- `brain-gcd`
-- `brain-progression`
-- `brain-prime`
+```bash
+brain-even
+```
 
-Grabación de instalación, partida ganada y partida perdida (`brain-even`):
-[https://asciinema.org/a/j7PsZuNauIBpmKOd](https://asciinema.org/a/j7PsZuNauIBpmKOd)
+También se pueden ejecutar sin instalarlos, con `make <comando>` (por ejemplo, `make brain-calc`).
 
-Grabación de `brain-calc` (inicio, victoria y derrota):
-[https://asciinema.org/a/cxOKADq9jcVl6es5](https://asciinema.org/a/cxOKADq9jcVl6es5)
-
-Grabación de `brain-gcd` (inicio, caso correcto y caso incorrecto):
-[https://asciinema.org/a/BDsGQfJlWnWQbEJ2](https://asciinema.org/a/BDsGQfJlWnWQbEJ2)
-
-Grabación de `brain-progression` (partida con respuestas correctas y partida con error):
-[https://asciinema.org/a/r1G8S8lL0pS3DWDq](https://asciinema.org/a/r1G8S8lL0pS3DWDq)
-
-Grabación de `brain-prime` (partida con respuestas correctas y partida con error):
-[https://asciinema.org/a/qHThJ4nhA8srOOWG](https://asciinema.org/a/qHThJ4nhA8srOOWG)
+```bash
+make lint   # ESLint
+```
 
 ---
 
@@ -75,4 +76,4 @@ Las pruebas se ejecutan en cada commit. El archivo `.github/workflows/hexlet-che
 
 ## Acerca de Códica
 
-[Códica](https://app.codica.la/) es una escuela de programación: programas de aprendizaje propios con práctica, apoyo de mentores y proyectos reales que quedan en su currículum. Este repositorio es uno de esos proyectos.
+Este repositorio es el primer proyecto del programa [Desarrollo Fullstack con JavaScript](https://app.codica.la/programs/fullstack-javascript) de [Códica](https://app.codica.la/), una escuela de programación con práctica, apoyo de mentores y proyectos reales.
