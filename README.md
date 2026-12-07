@@ -5,7 +5,7 @@
 
 Cinco juegos de cálculo mental para la terminal, hechos con Node.js. En cada juego hay que acertar tres preguntas seguidas para ganar; con un solo error, la partida termina y se muestra la respuesta correcta.
 
-[![Partida de brain-even en la terminal](https://asciinema.org/a/j7PsZuNauIBpmKOd.svg)](https://asciinema.org/a/j7PsZuNauIBpmKOd)
+[![Partida de brain-even en la terminal](docs/demo.svg)](https://asciinema.org/a/j7PsZuNauIBpmKOd)
 
 ## Juegos
 
